@@ -1,0 +1,68 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Full screen center */
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* App container */
+.App {
+  text-align: center;
+}
+
+/* Board container */
+.board-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Each row */
+.board-row {
+  display: flex;
+  gap: 10px;
+}
+
+/* Square styling */
+.square {
+  width: 100px;
+  height: 100px;
+  background: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 10px;
+  cursor: pointer;
+
+  font-size: 2rem;
+  font-weight: bold;
+
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+
+  transition: 0.2s;
+}
+
+/* Hover effect */
+.square:hover {
+  background: #e3f2fd;
+  transform: scale(1.05);
+}
+
+/* X / O text */
+.square h5 {
+  font-size: 2.5rem;
+  color: #333;
+}
